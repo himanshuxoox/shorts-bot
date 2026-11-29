@@ -1,5 +1,5 @@
 {
- "next_id": 1002,
+ "next_id": 1004,
  "shorts": [
   {
    "id": 1000,
@@ -99,6 +99,100 @@
       0.036,
       0.393,
       0.707
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1002,
+   "date": "2026-11-30",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "tower",
+    "palette": "candy",
+    "hitter": "steel",
+    "backdrop": "orange",
+    "id": 1002,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 22.6,
+    "elev": 17.5,
+    "hook": "How HEAVY to smash the TOWER?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.243,
+      0.986
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1003,
+   "date": "2026-11-30",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "tower",
+    "palette": "berry",
+    "hitter": "gold",
+    "backdrop": "mint",
+    "id": 1003,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": -10.4,
+    "elev": 16.4,
+    "hook": "Which ball breaks the TOWER?",
+    "k": 4.84
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.136,
+      0.879,
+      0.914
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.164,
+      0.85,
+      0.914
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.05,
+      0.786,
+      0.921
      ],
      "ok"
     ]
