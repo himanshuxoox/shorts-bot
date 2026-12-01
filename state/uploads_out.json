@@ -2021,5 +2021,21 @@
   "seed": 1931,
   "publish_at": "2026-12-06T09:00:00+05:30",
   "long_form": true
+ },
+ "1qMtKGsojoA": {
+  "format": "s3d_blast",
+  "title": "How much POWER to blow up the TOWERS? Power 1 vs Power 10 vs Power 100 😳 #shorts",
+  "seed": 1004,
+  "publish_at": "2026-12-02T15:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "Wfkw42Dep_c": {
+  "format": "s3d_quake",
+  "title": "Which EARTHQUAKE knocks down the TOWERS? Magnitude 3 vs Magnitude 6 vs Magnitude 9 😳 #shorts",
+  "seed": 1005,
+  "publish_at": "2026-12-02T17:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
