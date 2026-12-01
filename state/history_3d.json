@@ -1,5 +1,5 @@
 {
- "next_id": 1004,
+ "next_id": 1006,
  "shorts": [
   {
    "id": 1000,
@@ -193,6 +193,82 @@
       0.05,
       0.786,
       0.921
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1004,
+   "date": "2026-12-01",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "columns",
+    "palette": "sunset",
+    "hitter": "-",
+    "backdrop": "lavender",
+    "id": 1004,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 37.0,
+    "elev": 16.6,
+    "hook": "How much POWER to blow up the TOWERS?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.535,
+      0.744
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1005,
+   "date": "2026-12-01",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "columns",
+    "palette": "checker",
+    "hitter": "-",
+    "backdrop": "pink",
+    "id": 1005,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": 20.6,
+    "elev": 19.2,
+    "hook": "Which EARTHQUAKE knocks down the TOWERS?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      1.0,
+      1.0
      ],
      "ok"
     ]

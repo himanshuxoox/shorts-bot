@@ -413,18 +413,91 @@
    "published": "2026-11-20",
    "query": "softbody simulation satisfying",
    "seen": "2026-11-30"
+  },
+  {
+   "id": "9JGnzzoYEac",
+   "title": "Procedural 3D Character Physics & Motion Experiments | Live Cinema 4D Animation Stream",
+   "channel": "Fireknight99",
+   "views": 501382,
+   "published": "2026-11-19",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "E5Ob3JzYXCg",
+   "title": "Two Soft Cylinders Falling into Three Rings | 3D Simulation",
+   "channel": "Kintsugi 3DCG",
+   "views": 282861,
+   "published": "2026-11-28",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "zOwhgKW4gXs",
+   "title": "Satisfying 3D Animation: Automated Dice Making Machine",
+   "channel": "LAYAR KREASI",
+   "views": 377147,
+   "published": "2026-11-27",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "4hQxZj6rxmc",
+   "title": "Tanjiro × Simulation | 0–100% Satisfying Transformation 🔥 #animation #anime #simulation",
+   "channel": "Adii X",
+   "views": 203724,
+   "published": "2026-11-28",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "5an377eOv4A",
+   "title": "0% vs 100% Torus x Sphere Soft Body 3D Simulation",
+   "channel": "Bouncelegant",
+   "views": 194857,
+   "published": "2026-11-29",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "zE7bxKnj5kw",
+   "title": "The Most Satisfying Probability Machine 🌈 #shorts",
+   "channel": "AMP Digitals",
+   "views": 193908,
+   "published": "2026-11-28",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
+  },
+  {
+   "id": "mkAyxNDVFDw",
+   "title": "The Most Satisfying Minecraft Physics Showcase 🤯 | 4K Simulation",
+   "channel": "Satisfy Craft",
+   "views": 18073,
+   "published": "2026-11-21",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-01"
   }
  ],
  "own": {
   "5MFY32k5kMQ": {
-   "views": 1118,
+   "views": 1219,
    "seed": 1000,
-   "at": "2026-11-30T03:25:55.841452+05:30"
+   "at": "2026-12-01T10:30:12.634771+05:30"
   },
   "mPyETuvUano": {
-   "views": 1730,
+   "views": 2000,
    "seed": 1001,
-   "at": "2026-11-30T03:25:55.841452+05:30"
+   "at": "2026-12-01T10:30:12.634771+05:30"
+  },
+  "CxsbLpVCLNQ": {
+   "views": 0,
+   "seed": 1002,
+   "at": "2026-12-01T10:30:12.634771+05:30"
+  },
+  "26vFw6gYcBU": {
+   "views": 0,
+   "seed": 1003,
+   "at": "2026-12-01T10:30:12.634771+05:30"
   }
  },
  "log": [
@@ -437,21 +510,26 @@
    "date": "2026-11-30",
    "query": "softbody simulation satisfying",
    "found": 25
+  },
+  {
+   "date": "2026-12-01",
+   "query": "satisfying 3d simulation",
+   "found": 25
   }
  ],
  "trend_weights": {
-  "action:drop": 95.55873007224903,
-  "action:wrecking": 85.26036373068806,
+  "action:drop": 106.30001915656177,
+  "action:wrecking": 90.55007974259642,
   "hitter:steel": 27.25957342048581,
+  "variable:height": 15.74993941396534,
   "hitter:gold": 10.808132643775696,
-  "variable:height": 10.298366341560964,
   "structure:cube": 5.579584689916666,
   "variable:size": 5.509379968649839,
   "structure:tower": 5.308466232704176,
   "structure:columns": 5.308466232704176
  },
  "unsupported_trends": {
-  "\\bjelly|\\bslime|\\bsoft": 108.27440639694392,
+  "\\bjelly|\\bslime|\\bsoft": 119.01569548125666,
   "\\bwater|\\bfluid|\\bliquid": 21.194965769998834,
   "\\bcloth|\\bfabric|\\bsilk": 16.76491917764107,
   "\\bglass": 9.884156289020483,
@@ -459,18 +537,25 @@
   "\\bmarble": 5.386809192463684
  },
  "own_scores": {
-  "action:drop": 3.048,
-  "structure:cube": 3.048,
-  "variable:height": 3.048,
-  "palette:mint": 3.048,
-  "backdrop:coral": 3.048,
-  "hitter:steel": 3.143,
-  "action:wrecking": 3.238,
-  "structure:pyramid": 3.238,
-  "variable:size": 3.238,
-  "palette:mono": 3.238,
-  "backdrop:sage": 3.238
+  "action:drop": 2.043,
+  "structure:cube": 3.086,
+  "variable:height": 3.086,
+  "palette:mint": 3.086,
+  "backdrop:coral": 3.086,
+  "hitter:steel": 2.462,
+  "action:wrecking": 2.151,
+  "structure:pyramid": 3.301,
+  "variable:size": 2.151,
+  "palette:mono": 3.301,
+  "backdrop:sage": 3.301,
+  "structure:tower": 1.0,
+  "variable:mass": 1.0,
+  "palette:candy": 1.0,
+  "backdrop:orange": 1.0,
+  "palette:berry": 1.0,
+  "backdrop:mint": 1.0,
+  "hitter:gold": 1.0
  },
- "channel_median_log": 3.221,
- "updated": "2026-11-30T03:25:55.841452+05:30"
+ "channel_median_log": 3.238,
+ "updated": "2026-12-01T10:30:12.634771+05:30"
 }
