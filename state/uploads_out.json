@@ -2044,5 +2044,29 @@
   "seed": 1932,
   "publish_at": "2026-12-06T15:00:00+05:30",
   "long_form": true
+ },
+ "KlnCVavgcQs": {
+  "format": "shrink_duo",
+  "title": "Pick a color! Every bounce shrinks the ball 🟣🔴 #shorts",
+  "seed": 1932,
+  "publish_at": "2026-12-02T19:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "4q7ChywdlAE": {
+  "format": "focus_stretch",
+  "title": "Stretch it, squash it — they STILL meet ✨ #shorts",
+  "seed": 1932,
+  "publish_at": "2026-12-02T21:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "lQjBd_slAj8": {
+  "format": "bumblebee",
+  "title": "Every bounce plays Flight of the Bumblebee… at 2x speed 🐝 #shorts",
+  "seed": 1932,
+  "publish_at": "2026-12-03T03:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
