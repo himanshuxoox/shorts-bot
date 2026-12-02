@@ -1,5 +1,5 @@
 {
- "next_id": 1006,
+ "next_id": 1008,
  "shorts": [
   {
    "id": 1000,
@@ -269,6 +269,100 @@
       0.0,
       1.0,
       1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1006,
+   "date": "2026-12-02",
+   "recipe": {
+    "action": "drop",
+    "variable": "gravity",
+    "structure": "wall",
+    "palette": "rainbow",
+    "hitter": "copper",
+    "backdrop": "sky",
+    "id": 1006,
+    "values": [
+     1.62,
+     9.81,
+     24.8
+    ],
+    "labels": [
+     "Moon gravity",
+     "Earth gravity",
+     "Jupiter gravity"
+    ],
+    "yaw": -5.6,
+    "elev": 24.1,
+    "hook": "The same crash on 3 PLANETS",
+    "k": 0.2066
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.211,
+      0.434,
+      0.132
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.211,
+      0.132,
+      0.237
+     ],
+     "high too weak"
+    ],
+    [
+     0.207,
+     [
+      0.118,
+      0.237,
+      0.697
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1007,
+   "date": "2026-12-02",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "wall",
+    "palette": "ocean",
+    "hitter": "steel",
+    "backdrop": "steel",
+    "id": 1007,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": -21.0,
+    "elev": 23.9,
+    "hook": "Which ball breaks the WALL?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.053,
+      0.276,
+      0.829
      ],
      "ok"
     ]
