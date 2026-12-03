@@ -656,38 +656,102 @@
    "published": "2026-11-25",
    "query": "3d physics simulation satisfying",
    "seen": "2026-12-02"
+  },
+  {
+   "id": "GuQnkn3gItQ",
+   "title": "0% vs 100% Rotating Platform x Sphere Soft Body 3D Simulation",
+   "channel": "Bouncelegant",
+   "views": 638025,
+   "published": "2026-12-01",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "_bbqz6455OA",
+   "title": "Soft Sphere & Cylinder Drop Down Stairs | 3D Simulation",
+   "channel": "Kintsugi 3DCG",
+   "views": 154318,
+   "published": "2026-12-02",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "bUypHqjZ_yA",
+   "title": "0% vs 100% Gear x Cylinder Soft Body 3D Simulation",
+   "channel": "Bouncelegant",
+   "views": 127695,
+   "published": "2026-12-02",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "O0gbt29PSOw",
+   "title": "0% vs 100% Torus Soft Body 3D Simulation",
+   "channel": "Bouncelegant",
+   "views": 132021,
+   "published": "2026-11-30",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "viBZHsNLqMU",
+   "title": "Silver chain vs Gold ball 🤩 Who do you will win ?😂 #shorts #viral #trending #creative",
+   "channel": "Lovelynxt",
+   "views": 131768,
+   "published": "2026-12-01",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "e5rxIY_gkOI",
+   "title": "Can You Watch This Sphere Simulation Without Getting Satisfied? 🟠✨ #satisfying # #roblox",
+   "channel": "Cube Toon",
+   "views": 143866,
+   "published": "2026-11-25",
+   "query": "satisfying 3d simulation",
+   "seen": "2026-12-03"
   }
  ],
  "own": {
   "5MFY32k5kMQ": {
-   "views": 1271,
+   "views": 1300,
    "seed": 1000,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
   },
   "mPyETuvUano": {
-   "views": 2139,
+   "views": 2204,
    "seed": 1001,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
   },
   "CxsbLpVCLNQ": {
-   "views": 887,
+   "views": 1013,
    "seed": 1002,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
   },
   "26vFw6gYcBU": {
-   "views": 1054,
+   "views": 1220,
    "seed": 1003,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
   },
   "1qMtKGsojoA": {
-   "views": 492,
+   "views": 891,
    "seed": 1004,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
   },
   "Wfkw42Dep_c": {
-   "views": 98,
+   "views": 860,
    "seed": 1005,
-   "at": "2026-12-02T18:09:06.236547+05:30"
+   "at": "2026-12-03T22:20:10.410005+05:30"
+  },
+  "oR15FRGPsNo": {
+   "views": 228,
+   "seed": 1006,
+   "at": "2026-12-03T22:20:10.410005+05:30"
+  },
+  "rqDr_ndgkZ8": {
+   "views": 882,
+   "seed": 1007,
+   "at": "2026-12-03T22:20:10.410005+05:30"
   }
  },
  "log": [
@@ -710,21 +774,27 @@
    "date": "2026-12-02",
    "query": "3d physics simulation satisfying",
    "found": 25
+  },
+  {
+   "date": "2026-12-03",
+   "query": "satisfying 3d simulation",
+   "found": 25
   }
  ],
  "trend_weights": {
-  "action:drop": 141.5575995754926,
-  "action:wrecking": 125.80766016152722,
+  "action:drop": 168.01703856688567,
+  "action:wrecking": 147.07868256681343,
   "hitter:steel": 32.1240845015442,
+  "variable:height": 20.938356000072186,
   "structure:cube": 16.142778197260956,
-  "variable:height": 15.74993941396534,
-  "hitter:gold": 10.808132643775696,
+  "hitter:gold": 15.927942597957918,
+  "action:spin": 5.804837696196602,
   "variable:size": 5.509379968649839,
   "structure:tower": 5.308466232704176,
   "structure:columns": 5.308466232704176
  },
  "unsupported_trends": {
-  "\\bjelly|\\bslime|\\bsoft": 128.71672775127013,
+  "\\bjelly|\\bslime|\\bsoft": 149.93679894403604,
   "\\bglass": 35.27667860862306,
   "\\bwater|\\bfluid|\\bliquid": 21.194965769998834,
   "\\bcloth|\\bfabric|\\bsilk": 16.76491917764107,
@@ -732,34 +802,41 @@
   "\\bcar\\b|\\btruck": 5.964468003827806
  },
  "own_scores": {
-  "action:drop": 3.05,
-  "structure:cube": 3.104,
-  "variable:height": 3.104,
-  "palette:mint": 3.104,
-  "backdrop:coral": 3.104,
-  "hitter:steel": 3.127,
-  "action:wrecking": 3.225,
-  "structure:pyramid": 3.33,
-  "variable:size": 3.177,
-  "palette:mono": 3.33,
-  "backdrop:sage": 3.33,
-  "structure:tower": 2.985,
-  "variable:mass": 2.948,
-  "palette:candy": 2.948,
-  "backdrop:orange": 2.948,
-  "palette:berry": 3.023,
-  "backdrop:mint": 3.023,
-  "hitter:gold": 3.023,
-  "action:blast": 2.692,
-  "structure:columns": 2.342,
-  "variable:power": 2.692,
-  "palette:sunset": 2.692,
-  "backdrop:lavender": 2.692,
-  "action:quake": 1.991,
-  "variable:magnitude": 1.991,
-  "palette:checker": 1.991,
-  "backdrop:pink": 1.991
+  "action:drop": 2.898,
+  "structure:cube": 3.114,
+  "variable:height": 3.114,
+  "palette:mint": 3.114,
+  "backdrop:coral": 3.114,
+  "hitter:steel": 3.102,
+  "action:wrecking": 3.179,
+  "structure:pyramid": 3.343,
+  "variable:size": 3.125,
+  "palette:mono": 3.343,
+  "backdrop:sage": 3.343,
+  "structure:tower": 3.046,
+  "variable:mass": 3.006,
+  "palette:candy": 3.006,
+  "backdrop:orange": 3.006,
+  "palette:berry": 3.086,
+  "backdrop:mint": 3.086,
+  "hitter:gold": 3.086,
+  "action:blast": 2.95,
+  "structure:columns": 2.942,
+  "variable:power": 2.95,
+  "palette:sunset": 2.95,
+  "backdrop:lavender": 2.95,
+  "action:quake": 2.934,
+  "variable:magnitude": 2.934,
+  "palette:checker": 2.934,
+  "backdrop:pink": 2.934,
+  "structure:wall": 2.652,
+  "variable:gravity": 2.358,
+  "palette:rainbow": 2.358,
+  "backdrop:sky": 2.358,
+  "hitter:copper": 2.358,
+  "palette:ocean": 2.945,
+  "backdrop:steel": 2.945
  },
- "channel_median_log": 3.238,
- "updated": "2026-12-02T18:09:06.236547+05:30"
+ "channel_median_log": 3.221,
+ "updated": "2026-12-03T22:20:10.410005+05:30"
 }
