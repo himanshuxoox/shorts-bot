@@ -2092,5 +2092,21 @@
   "publish_at": "2026-12-03T17:30:00+05:30",
   "long_form": false,
   "paced": false
+ },
+ "oMAucroTdeg": {
+  "format": "s3d_spin",
+  "title": "How FAST until the CUBE flies apart? 10 RPM vs 60 RPM vs 200 RPM 😳 #shorts",
+  "seed": 1008,
+  "publish_at": "2026-12-04T15:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "wI5LXkLP1JI": {
+  "format": "s3d_wind",
+  "title": "How much WIND to knock down the PYRAMID? 20 km/h vs 80 km/h vs 300 km/h 😳 #shorts",
+  "seed": 1009,
+  "publish_at": "2026-12-04T17:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
