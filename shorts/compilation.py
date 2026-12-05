@@ -283,10 +283,21 @@ def render_video(cfg, base):
     parts.append(intro)
     t += _dur(intro)
     start = 500000 + cfg.seed * 50                                 # own seed range, never a Short's seed
+    spare = [f for f in POOL if f not in cfg.picks]
+    random.Random(cfg.seed).shuffle(spare)
     for k, fmt in enumerate(cfg.picks, 1):
-        mod = batch.MODS[fmt]
-        s = batch.find_seed(mod, start + k * 7)
-        item = batch.render_one((fmt, s, tmp, k, None))
+        item = None
+        for attempt in range(4):                                   # a failed segment is replaced
+            mod = batch.MODS[fmt]
+            s = batch.find_seed(mod, start + k * 7 + attempt * 1000)
+            try:
+                item = batch.render_one((fmt, s, tmp, k, None))
+                break
+            except Exception as e:
+                print(f"   compilation {k}/{n}: {fmt} failed ({str(e)[:100]}), trying another", flush=True)
+                fmt = spare.pop() if spare else fmt
+        if item is None:
+            continue
         mp4 = os.path.join(tmp, item["file"])
         cap = CAPTIONS.get(fmt) or re.sub(r"#\w+|[^\w\s?!,.'’…-]", "", item["title"]).strip()
         top, bg = crop_top(mp4)

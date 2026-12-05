@@ -118,6 +118,16 @@ def render_one(args):
     return _finish(mod, fmt, seed, base, res, cfg, round(len(frames) / FPS + LOOP_S, 2), idx, t0)
 
 
+def render_safe(args):
+    """render_one that never takes the whole batch down: a failed video is logged and skipped"""
+    try:
+        return render_one(args)
+    except Exception:
+        import traceback
+        print(f"[{args[3]}] {args[0]} seed={args[1]} FAILED, skipped:\n{traceback.format_exc()[-1500:]}", flush=True)
+        return None
+
+
 def _finish(mod, fmt, seed, base, res, cfg, duration, idx, t0):
     facts = mod.metadata_facts(res, cfg)
     meta = metadata.build(facts, seed)
@@ -220,9 +230,12 @@ def main():
     jobs.sort(key=lambda j: not hasattr(MODS[j[0]], "render_video"))   # long renders start first
     if a.workers > 1:
         with Pool(a.workers) as p:
-            items = p.map(render_one, jobs)
+            items = p.map(render_safe, jobs)
     else:
-        items = [render_one(j) for j in jobs]
+        items = [render_safe(j) for j in jobs]
+    items = [it for it in items if it]                      # a failed video doesn't stop the others
+    if not items:
+        raise SystemExit("every video failed")
     items.sort(key=lambda it: it["file"])                  # back to 01, 02, ... order
 
     dedupe_titles(items, out_dir, recent={v["title"] for v in st["videos"][-24:]})

@@ -77,42 +77,55 @@ def _scan(m, sol, t_end, n, step=0.025):
 
 
 def plan(seed, n):
-    """search a start where at least 3 suns get thrown out, spread over ~20 s of video."""
-    rng = random.Random(seed * 104729 + n)
+    """search a start where at least 3 suns get thrown out, spread over ~20 s of video.
+    If no start passes the strict rules, the rules are relaxed step by step: this never fails (a
+    failed plan used to stop the whole daily batch)."""
     m = np.ones(n)
     T_SIM = 45.0
-    for _try in range(120):
-        ang = np.array([rng.uniform(0, 2 * math.pi) for _ in range(n)])
-        rad = np.array([1.6 * math.sqrt(rng.uniform(0.15, 1)) for _ in range(n)])
-        p = np.stack([rad * np.cos(ang), rad * np.sin(ang)], 1)
-        spin = rng.uniform(0.0, 0.14) * rng.choice([-1, 1])
-        v = spin * np.stack([-p[:, 1], p[:, 0]], 1) + np.array([[rng.gauss(0, 0.04), rng.gauss(0, 0.04)] for _ in range(n)])
-        p -= p.mean(0)
-        v -= v.mean(0)
-        y0 = np.concatenate([p.ravel(), v.ravel()])
-        # ONE trajectory for both the OUT checks and the picture (the motion is chaotic: integrating
-        # again with other settings would give a different dance and the labels would be wrong)
-        sol = solve_ivp(accel_fn(m), (0, T_SIM + 12), y0, method="DOP853", rtol=1e-8, atol=1e-8, dense_output=True)
-        if not sol.success:
-            continue
-        outs, _inside = _scan(m, sol, T_SIM, n)
-        if len(outs) < (2 if n == 6 else 3):
-            continue
-        t_last = outs[-1][0]
-        k = 17.0 / (t_last + 1.0)                     # last OUT at ~17 s of video
-        if outs[0][0] * k < 2.0 or k > 2.5:
-            continue
-        shown = []
-        for t, _w in outs:                            # flashes at least 0.8 s apart on screen
-            shown.append(max(t * k, (shown[-1] + 0.8) if shown else 0))
-        if max(np.diff([0] + shown)) > 7.5 or shown[-1] > 19.0:
-            continue
-        T = t_last + 1.0 + 3.6 / k
-        if T > T_SIM + 12:
-            continue
-        inside = sorted(set(range(n)) - {w for _t, w in outs})
-        return dict(m=m, sol=sol, outs=outs, shown=shown, inside=inside, k=k, T=T)
-    raise RuntimeError("no good N-body start found")
+    levels = [  # (min outs, max k, first OUT at least (s), max gap (s), last OUT before (s), tries)
+        ((2 if n == 6 else 3), 2.5, 2.0, 7.5, 19.0, 120),
+        ((2 if n == 6 else 3), 3.5, 1.5, 9.0, 20.0, 120),
+        (2, 4.5, 1.0, 11.0, 21.0, 160),
+        (1, 6.0, 0.8, 14.0, 22.0, 200),
+    ]
+    best = None
+    for lvl, (min_outs, k_max, first_min, gap_max, last_max, tries) in enumerate(levels):
+        rng = random.Random(seed * 104729 + n + 7919 * lvl)
+        for _try in range(tries):
+            ang = np.array([rng.uniform(0, 2 * math.pi) for _ in range(n)])
+            rad = np.array([1.6 * math.sqrt(rng.uniform(0.15, 1)) for _ in range(n)])
+            p = np.stack([rad * np.cos(ang), rad * np.sin(ang)], 1)
+            spin = rng.uniform(0.0, 0.14) * rng.choice([-1, 1])
+            v = spin * np.stack([-p[:, 1], p[:, 0]], 1) + np.array([[rng.gauss(0, 0.04), rng.gauss(0, 0.04)] for _ in range(n)])
+            p -= p.mean(0)
+            v -= v.mean(0)
+            y0 = np.concatenate([p.ravel(), v.ravel()])
+            # ONE trajectory for both the OUT checks and the picture (the motion is chaotic: integrating
+            # again with other settings would give a different dance and the labels would be wrong)
+            sol = solve_ivp(accel_fn(m), (0, T_SIM + 12), y0, method="DOP853", rtol=1e-8, atol=1e-8, dense_output=True)
+            if not sol.success:
+                continue
+            outs, _inside = _scan(m, sol, T_SIM, n)
+            if not outs:
+                continue
+            t_last = outs[-1][0]
+            k = min(17.0 / (t_last + 1.0), k_max)
+            shown = []
+            for t, _w in outs:                        # flashes at least 0.8 s apart on screen
+                shown.append(max(t * k, (shown[-1] + 0.8) if shown else 0))
+            T = t_last + 1.0 + 3.6 / k
+            cand = dict(m=m, sol=sol, outs=outs, shown=shown, k=k, T=T,
+                        inside=sorted(set(range(n)) - {w for _t, w in outs}))
+            if T <= T_SIM + 12 and (best is None or len(outs) > len(best["outs"])):
+                best = cand
+            if len(outs) < min_outs or outs[0][0] * k < first_min or 17.0 / (t_last + 1.0) > k_max:
+                continue
+            if max(np.diff([0] + shown)) > gap_max or shown[-1] > last_max or T > T_SIM + 12:
+                continue
+            return cand
+    if best is not None:
+        return best
+    raise RuntimeError("no N-body start at all")
 
 
 class NBody(ShortScene):
