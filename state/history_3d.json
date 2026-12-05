@@ -1,5 +1,5 @@
 {
- "next_id": 1012,
+ "next_id": 1014,
  "shorts": [
   {
    "id": 1000,
@@ -541,6 +541,82 @@
      [
       0.0,
       0.197,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1012,
+   "date": "2026-12-06",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "cube",
+    "palette": "mono",
+    "hitter": "-",
+    "backdrop": "sage",
+    "id": 1012,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": -27.6,
+    "elev": 20.7,
+    "hook": "How much POWER to blow up the CUBE?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.768,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1013,
+   "date": "2026-12-06",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "wall",
+    "palette": "sunset",
+    "hitter": "-",
+    "backdrop": "sand",
+    "id": 1013,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": 25.4,
+    "elev": 13.2,
+    "hook": "Which EARTHQUAKE knocks down the WALL?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.118,
       1.0
      ],
      "ok"
