@@ -1,5 +1,5 @@
 {
- "next_id": 1014,
+ "next_id": 1016,
  "shorts": [
   {
    "id": 1000,
@@ -622,6 +622,82 @@
      "ok"
     ]
    ]
+  },
+  {
+   "id": 1014,
+   "date": "2026-12-07",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "mass",
+    "structure": "wall",
+    "palette": "mint",
+    "hitter": "steel",
+    "backdrop": "peach",
+    "id": 1014,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 19.6,
+    "elev": 21.2,
+    "hook": "Which one breaks the WALL?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.276,
+      0.737
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1015,
+   "date": "2026-12-07",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "columns",
+    "palette": "berry",
+    "hitter": "steel",
+    "backdrop": "sky",
+    "id": 1015,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": -37.9,
+    "elev": 13.1,
+    "hook": "How HEAVY to smash the TOWERS?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.535,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
   }
  ],
  "rejected": [
@@ -781,6 +857,210 @@
   {
    "sig": "drop|height|columns|mint|steel",
    "date": "2026-12-05",
+   "tests": [
+    [
+     1.0,
+     [
+      0.86,
+      0.326,
+      0.977
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.907,
+      0.395,
+      0.535
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.0,
+      0.465,
+      0.209
+     ],
+     "high too weak"
+    ],
+    [
+     2.2,
+     [
+      0.907,
+      0.395,
+      0.535
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.0,
+      0.465,
+      0.209
+     ],
+     "high too weak"
+    ]
+   ]
+  },
+  {
+   "sig": "drop|height|pyramid|ocean|black",
+   "date": "2026-12-07",
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.029,
+      0.036
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.05,
+      0.143,
+      0.1
+     ],
+     "high too weak"
+    ],
+    [
+     0.207,
+     [
+      0.221,
+      0.3,
+      0.257
+     ],
+     "low too strong"
+    ],
+    [
+     0.455,
+     [
+      0.05,
+      0.143,
+      0.1
+     ],
+     "high too weak"
+    ],
+    [
+     0.207,
+     [
+      0.221,
+      0.3,
+      0.257
+     ],
+     "low too strong"
+    ]
+   ]
+  },
+  {
+   "sig": "wrecking|size|columns|berry|gold",
+   "date": "2026-12-07",
+   "tests": [
+    [
+     1.0,
+     [
+      0.186,
+      0.256,
+      0.628
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.233,
+      0.256,
+      0.698
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.233,
+      0.256,
+      0.628
+     ],
+     "low too strong"
+    ],
+    [
+     10.648,
+     [
+      0.233,
+      0.256,
+      0.628
+     ],
+     "low too strong"
+    ],
+    [
+     23.426,
+     [
+      0.256,
+      0.233,
+      0.651
+     ],
+     "low too strong"
+    ]
+   ]
+  },
+  {
+   "sig": "drop|height|tower|ocean|black",
+   "date": "2026-12-07",
+   "tests": [
+    [
+     1.0,
+     [
+      0.129,
+      0.086,
+      0.271
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.0,
+      0.043,
+      0.143
+     ],
+     "high too weak"
+    ],
+    [
+     1.0,
+     [
+      0.129,
+      0.086,
+      0.271
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.0,
+      0.043,
+      0.143
+     ],
+     "high too weak"
+    ],
+    [
+     1.0,
+     [
+      0.129,
+      0.086,
+      0.271
+     ],
+     "low too strong"
+    ]
+   ]
+  },
+  {
+   "sig": "drop|height|columns|candy|steel",
+   "date": "2026-12-07",
    "tests": [
     [
      1.0,
