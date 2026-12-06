@@ -2179,5 +2179,21 @@
   "publish_at": "2026-12-07T15:30:00+05:30",
   "long_form": false,
   "paced": false
+ },
+ "cn105jGwIbk": {
+  "format": "s3d_blast",
+  "title": "How much POWER to blow up the CUBE? Power 1 vs Power 10 vs Power 100 😳 #shorts",
+  "seed": 1012,
+  "publish_at": "2026-12-07T17:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "RewRQhakgXI": {
+  "format": "s3d_quake",
+  "title": "Which EARTHQUAKE knocks down the WALL? Magnitude 3 vs Magnitude 6 vs Magnitude 9 😳 #shorts",
+  "seed": 1013,
+  "publish_at": "2026-12-07T19:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
