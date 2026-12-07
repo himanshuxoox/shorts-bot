@@ -1,5 +1,5 @@
 {
- "next_seed": 1935,
+ "next_seed": 1936,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2130,7 +2130,19 @@
    "format": "compilation",
    "seed": 1934,
    "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
+  },
+  {
+   "date": "2026-12-07",
+   "format": "blackholes",
+   "seed": 1935,
+   "title": "Two black holes merge\u2026 watch the stars \ud83c\udf0c #shorts"
+  },
+  {
+   "date": "2026-12-07",
+   "format": "compilation",
+   "seed": 1935,
+   "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
   }
  ],
- "lineup_pos": 23
+ "lineup_pos": 24
 }
