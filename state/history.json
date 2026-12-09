@@ -1,5 +1,5 @@
 {
- "next_seed": 1937,
+ "next_seed": 1938,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2172,7 +2172,37 @@
    "format": "compilation",
    "seed": 1936,
    "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "squeeze",
+   "seed": 1937,
+   "title": "Every ball caught in the squeeze splits into 3 \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "figure8",
+   "seed": 1937,
+   "title": "The perfect orbit\u2026 and what breaks it \ud83c\udf0c #shorts"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "fourierart",
+   "seed": 1937,
+   "title": "Can circles paint a masterpiece? \ud83c\udfa8 Guess it first #shorts"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "shrink",
+   "seed": 1937,
+   "title": "Guess how many bounces before the wall wins \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "compilation",
+   "seed": 1937,
+   "title": "16 Oddly Satisfying Simulations \u2014 Watch Till the End"
   }
  ],
- "lineup_pos": 28
+ "lineup_pos": 32
 }
