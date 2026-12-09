@@ -2343,5 +2343,29 @@
   "seed": 1937,
   "publish_at": "2026-12-13T21:00:00+05:30",
   "long_form": true
+ },
+ "hTuel7O9siU": {
+  "format": "s3d_drop",
+  "title": "How HEAVY to smash the CUBE? 1 kg vs 50 kg vs 1,000 kg 😳 #shorts",
+  "seed": 1018,
+  "publish_at": "2026-12-10T15:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "y0Op__Fr2_w": {
+  "format": "s3d_quake",
+  "title": "Which EARTHQUAKE knocks down the CUBE? Magnitude 3 vs Magnitude 6 vs Magnitude 9 😳 #shorts",
+  "seed": 1019,
+  "publish_at": "2026-12-10T17:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "HZ2Re98R2j0": {
+  "format": "squeeze",
+  "title": "Every ball caught in the squeeze splits into 3 😳 #shorts",
+  "seed": 1937,
+  "publish_at": "2026-12-10T19:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
