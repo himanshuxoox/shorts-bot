@@ -1,5 +1,5 @@
 {
- "next_seed": 1939,
+ "next_seed": 1940,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2226,7 +2226,31 @@
    "format": "sortwheel",
    "seed": 1938,
    "title": "Can a sorting algorithm fix the rainbow? \ud83c\udf08 #shorts"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "fourier",
+   "seed": 1939,
+   "title": "Wait for the last circle \u2728 #shorts"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "shrink",
+   "seed": 1939,
+   "title": "Every bounce SHRINKS the ball and GROWS the wall \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "mirror",
+   "seed": 1939,
+   "title": "Can a mirror light a match? \ud83d\udd25 Watch the 3rd one #shorts"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "focus_stretch",
+   "seed": 1939,
+   "title": "Stretch it, squash it \u2014 they STILL meet \u2728 #shorts"
   }
  ],
- "lineup_pos": 0
+ "lineup_pos": 4
 }
