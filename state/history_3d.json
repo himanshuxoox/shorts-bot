@@ -1,5 +1,5 @@
 {
- "next_id": 1020,
+ "next_id": 1022,
  "shorts": [
   {
    "id": 1000,
@@ -859,6 +859,82 @@
      "ok"
     ]
    ]
+  },
+  {
+   "id": 1020,
+   "date": "2026-12-10",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "mass",
+    "structure": "cube",
+    "palette": "mint",
+    "hitter": "steel",
+    "backdrop": "lavender",
+    "id": 1020,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 27.8,
+    "elev": 23.1,
+    "hook": "Which one breaks the CUBE?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.119,
+      0.896
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1021,
+   "date": "2026-12-10",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "tower",
+    "palette": "sunset",
+    "hitter": "-",
+    "backdrop": "orange",
+    "id": 1021,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 6.5,
+    "elev": 16.6,
+    "hook": "How much POWER to blow up the TOWER?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.336,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
   }
  ],
  "rejected": [
@@ -1369,6 +1445,30 @@
       0.193
      ],
      "high too weak"
+    ]
+   ]
+  },
+  {
+   "sig": "wrecking|mass|columns|ocean|steel",
+   "date": "2026-12-10",
+   "tests": [
+    [
+     1.0,
+     [
+      0.233,
+      0.721,
+      0.628
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.0,
+      0.767,
+      0.605
+     ],
+     "middle out of order"
     ]
    ]
   }
