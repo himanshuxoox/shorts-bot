@@ -1,5 +1,5 @@
 {
- "next_seed": 1938,
+ "next_seed": 1939,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2202,7 +2202,31 @@
    "format": "compilation",
    "seed": 1937,
    "title": "16 Oddly Satisfying Simulations \u2014 Watch Till the End"
+  },
+  {
+   "date": "2026-12-10",
+   "format": "timestable",
+   "seed": 1938,
+   "title": "\u00d7 119 turns into graph paper?! \ud83e\udd2f #shorts"
+  },
+  {
+   "date": "2026-12-10",
+   "format": "shrinksphere",
+   "seed": 1938,
+   "title": "Did you recognize the music? \ud83c\udfb5 #shorts"
+  },
+  {
+   "date": "2026-12-10",
+   "format": "shrink_duo",
+   "seed": 1938,
+   "title": "Which ball lasts longer? \ud83d\ude33 \ud83d\udfe1\ud83d\udfe3 #shorts"
+  },
+  {
+   "date": "2026-12-10",
+   "format": "sortwheel",
+   "seed": 1938,
+   "title": "Can a sorting algorithm fix the rainbow? \ud83c\udf08 #shorts"
   }
  ],
- "lineup_pos": 32
+ "lineup_pos": 0
 }
