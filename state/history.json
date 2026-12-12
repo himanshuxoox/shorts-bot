@@ -1,5 +1,5 @@
 {
- "next_seed": 1945,
+ "next_seed": 1946,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2274,7 +2274,31 @@
    "format": "shrink_duo",
    "seed": 1944,
    "title": "Pick a color! Every bounce shrinks the ball \ud83d\udd34\ud83d\udfe3 #shorts"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "focus_stretch",
+   "seed": 1945,
+   "title": "I keep changing the shape\u2026 do they still meet? \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "bumblebee",
+   "seed": 1945,
+   "title": "Did you recognize the music? \ud83d\udc1d (2x speed) #shorts"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "figure8",
+   "seed": 1945,
+   "title": "Pick a color! Who gets thrown out of the figure 8? \ud83c\udf0c #shorts"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "rosette",
+   "seed": 1945,
+   "title": "What is a rosette orbit? \ud83c\udf38 #shorts"
   }
  ],
- "lineup_pos": 8
+ "lineup_pos": 12
 }
