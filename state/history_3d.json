@@ -1,5 +1,5 @@
 {
- "next_id": 1024,
+ "next_id": 1026,
  "shorts": [
   {
    "id": 1000,
@@ -1016,6 +1016,109 @@
       0.0,
       0.521,
       0.621
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1024,
+   "date": "2026-12-12",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "tower",
+    "palette": "berry",
+    "hitter": "-",
+    "backdrop": "orange",
+    "id": 1024,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": 31.6,
+    "elev": 25.8,
+    "hook": "Which EARTHQUAKE knocks down the TOWER?",
+    "k": 1.44
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "middle too weak"
+    ],
+    [
+     1.2,
+     [
+      0.0,
+      0.007,
+      1.0
+     ],
+     "middle too weak"
+    ],
+    [
+     1.44,
+     [
+      0.0,
+      0.95,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1025,
+   "date": "2026-12-12",
+   "recipe": {
+    "action": "drop",
+    "variable": "height",
+    "structure": "cube",
+    "palette": "sunset",
+    "hitter": "steel",
+    "backdrop": "steel",
+    "id": 1025,
+    "values": [
+     1,
+     5,
+     25
+    ],
+    "labels": [
+     "1 m",
+     "5 m",
+     "25 m"
+    ],
+    "yaw": 15.8,
+    "elev": 18.2,
+    "hook": "From how high does it SMASH the CUBE?",
+    "k": 0.4545
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.021,
+      0.035
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.0,
+      0.215,
+      0.42
      ],
      "ok"
     ]
