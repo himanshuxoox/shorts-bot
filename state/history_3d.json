@@ -1,5 +1,5 @@
 {
- "next_id": 1026,
+ "next_id": 1028,
  "shorts": [
   {
    "id": 1000,
@@ -1119,6 +1119,100 @@
       0.0,
       0.215,
       0.42
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1026,
+   "date": "2026-12-13",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "pyramid",
+    "palette": "checker",
+    "hitter": "steel",
+    "backdrop": "mint",
+    "id": 1026,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": 1.6,
+    "elev": 22.2,
+    "hook": "Which ball breaks the PYRAMID?",
+    "k": 4.84
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.264,
+      0.393,
+      0.7
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.207,
+      0.393,
+      0.7
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.036,
+      0.393,
+      0.707
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1027,
+   "date": "2026-12-13",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "wall",
+    "palette": "checker",
+    "hitter": "-",
+    "backdrop": "lavender",
+    "id": 1027,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": -16.3,
+    "elev": 24.9,
+    "hook": "How much POWER to blow up the WALL?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.737,
+      1.0
      ],
      "ok"
     ]
