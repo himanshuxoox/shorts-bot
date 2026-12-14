@@ -1,5 +1,5 @@
 {
- "next_seed": 1946,
+ "next_seed": 1947,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2298,6 +2298,12 @@
    "format": "rosette",
    "seed": 1945,
    "title": "What is a rosette orbit? \ud83c\udf38 #shorts"
+  },
+  {
+   "date": "2026-12-14",
+   "format": "compilation",
+   "seed": 1946,
+   "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
   }
  ],
  "lineup_pos": 12
