@@ -1,5 +1,5 @@
 {
- "next_seed": 1947,
+ "next_seed": 1948,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2304,7 +2304,25 @@
    "format": "compilation",
    "seed": 1946,
    "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
+  },
+  {
+   "date": "2026-12-15",
+   "format": "shrink",
+   "seed": 1947,
+   "title": "Ball vs wall \u2014 who wins? \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-15",
+   "format": "fourier",
+   "seed": 1947,
+   "title": "Only circles. What will they draw? \ud83e\udd2f #shorts"
+  },
+  {
+   "date": "2026-12-15",
+   "format": "compilation",
+   "seed": 1947,
+   "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
   }
  ],
- "lineup_pos": 12
+ "lineup_pos": 14
 }
