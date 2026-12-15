@@ -1,5 +1,5 @@
 {
- "next_seed": 1948,
+ "next_seed": 1950,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2322,7 +2322,37 @@
    "format": "compilation",
    "seed": 1947,
    "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "metronomes",
+   "seed": 1948,
+   "title": "From chaos to perfect sync, by themselves \u23f1\ufe0f #shorts"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "focus_stretch",
+   "seed": 1948,
+   "title": "Will they still meet if I stretch it? \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "hilbert3d",
+   "seed": 1948,
+   "title": "Every corner splits into 8\u2026 \ud83e\uddca #shorts"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "arms",
+   "seed": 1949,
+   "title": "Every bounce adds an ARM \ud83d\ude33 212 arms later\u2026 #shorts"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "compilation",
+   "seed": 1948,
+   "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
   }
  ],
- "lineup_pos": 14
+ "lineup_pos": 18
 }
