@@ -1,5 +1,5 @@
 {
- "next_id": 1032,
+ "next_id": 1034,
  "shorts": [
   {
    "id": 1000,
@@ -1383,6 +1383,82 @@
       0.0,
       1.0,
       1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1032,
+   "date": "2026-12-17",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "wall",
+    "palette": "mint",
+    "hitter": "steel",
+    "backdrop": "sage",
+    "id": 1032,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": -5.5,
+    "elev": 24.7,
+    "hook": "Which ball breaks the WALL?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.053,
+      0.276,
+      0.829
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1033,
+   "date": "2026-12-17",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "pyramid",
+    "palette": "ocean",
+    "hitter": "steel",
+    "backdrop": "mint",
+    "id": 1033,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 17.6,
+    "elev": 21.8,
+    "hook": "How HEAVY to smash the PYRAMID?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.079,
+      0.836
      ],
      "ok"
     ]
