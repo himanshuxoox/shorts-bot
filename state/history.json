@@ -1,5 +1,5 @@
 {
- "next_seed": 1950,
+ "next_seed": 1956,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2352,7 +2352,43 @@
    "format": "compilation",
    "seed": 1948,
    "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "fourierart",
+   "seed": 1950,
+   "title": "Can circles paint a masterpiece? \ud83c\udfa8 Guess it first #shorts"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "mirror",
+   "seed": 1950,
+   "title": "3 mirrors. Only ONE lights the match \ud83d\udd25 #shorts"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "shrink",
+   "seed": 1950,
+   "title": "Guess how many bounces before the wall wins \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "chaosgame",
+   "seed": 1950,
+   "title": "Pick a random corner. Jump. Repeat. \ud83c\udfb2 #shorts"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "shrink_shape",
+   "seed": 1955,
+   "title": "Did you recognize the music? \ud83c\udfb5 #shorts"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "compilation",
+   "seed": 1950,
+   "title": "16 Oddly Satisfying Simulations \u2014 Watch Till the End"
   }
  ],
- "lineup_pos": 18
+ "lineup_pos": 23
 }
