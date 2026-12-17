@@ -1,5 +1,5 @@
 {
- "next_seed": 1956,
+ "next_seed": 1957,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2388,7 +2388,31 @@
    "format": "compilation",
    "seed": 1950,
    "title": "16 Oddly Satisfying Simulations \u2014 Watch Till the End"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "blackholes",
+   "seed": 1956,
+   "title": "Two black holes merge\u2026 watch the stars \ud83c\udf0c #shorts"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "focus_stretch",
+   "seed": 1956,
+   "title": "Will they still meet if I stretch it? \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "bumblebee",
+   "seed": 1956,
+   "title": "The ball is 2x faster\u2026 can you keep up with the song? \ud83d\udc1d #shorts"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "fourier",
+   "seed": 1956,
+   "title": "Spinning circles draw THIS\u2026 guess first \ud83d\ude33 #shorts"
   }
  ],
- "lineup_pos": 23
+ "lineup_pos": 27
 }
