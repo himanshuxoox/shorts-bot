@@ -2747,5 +2747,21 @@
   "publish_at": "2026-12-19T03:30:00+05:30",
   "long_form": false,
   "paced": false
+ },
+ "w4oMfYMSpFE": {
+  "format": "s3d_spin",
+  "title": "How FAST until the CUBE flies apart? 10 RPM vs 60 RPM vs 200 RPM 😳 #shorts",
+  "seed": 1034,
+  "publish_at": "2026-12-19T07:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "8ZGIzj3Iwdo": {
+  "format": "s3d_wind",
+  "title": "How much WIND to knock down the TOWERS? 20 km/h vs 80 km/h vs 300 km/h 😳 #shorts",
+  "seed": 1035,
+  "publish_at": "2026-12-19T15:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
