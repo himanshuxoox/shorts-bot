@@ -2691,5 +2691,29 @@
   "seed": 1950,
   "publish_at": "2026-12-20T21:00:00+05:30",
   "long_form": true
+ },
+ "5cW-F9l2OPA": {
+  "format": "s3d_wrecking",
+  "title": "Which ball breaks the WALL? Small ball vs Medium ball vs HUGE ball 😳 #shorts",
+  "seed": 1032,
+  "publish_at": "2026-12-18T03:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "QFKPEvhnpaY": {
+  "format": "s3d_drop",
+  "title": "How HEAVY to smash the PYRAMID? 1 kg vs 50 kg vs 1,000 kg 😳 #shorts",
+  "seed": 1033,
+  "publish_at": "2026-12-18T07:30:00+05:30",
+  "long_form": false,
+  "paced": false
+ },
+ "T7audlCY5_g": {
+  "format": "fourierart",
+  "title": "Can circles paint a masterpiece? 🎨 Guess it first #shorts",
+  "seed": 1950,
+  "publish_at": "2026-12-18T15:30:00+05:30",
+  "long_form": false,
+  "paced": false
  }
 }
