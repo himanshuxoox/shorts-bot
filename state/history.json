@@ -1,5 +1,5 @@
 {
- "next_seed": 1958,
+ "next_seed": 1959,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2436,7 +2436,31 @@
    "format": "fourierart",
    "seed": 1957,
    "title": "1,500 spinning circles paint a FAMOUS painting \ud83e\udd2f #shorts"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "shrink",
+   "seed": 1958,
+   "title": "Every bounce SHRINKS the ball and GROWS the wall \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "timestable",
+   "seed": 1958,
+   "title": "Guess how many petals \u00d7 10 makes \ud83c\udf38 #shorts"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "shrinksphere",
+   "seed": 1958,
+   "title": "Ball vs a growing wall \u2014 in 3D \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "compilation",
+   "seed": 1958,
+   "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
   }
  ],
- "lineup_pos": 31
+ "lineup_pos": 34
 }
