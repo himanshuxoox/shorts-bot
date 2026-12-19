@@ -1,5 +1,5 @@
 {
- "next_id": 1038,
+ "next_id": 1040,
  "shorts": [
   {
    "id": 1000,
@@ -1633,6 +1633,91 @@
      "ok"
     ]
    ]
+  },
+  {
+   "id": 1038,
+   "date": "2026-12-20",
+   "recipe": {
+    "action": "drop",
+    "variable": "gravity",
+    "structure": "cube",
+    "palette": "sunset",
+    "hitter": "steel",
+    "backdrop": "lavender",
+    "id": 1038,
+    "values": [
+     1.62,
+     9.81,
+     24.8
+    ],
+    "labels": [
+     "Moon gravity",
+     "Earth gravity",
+     "Jupiter gravity"
+    ],
+    "yaw": -21.7,
+    "elev": 21.3,
+    "hook": "The same crash on 3 PLANETS",
+    "k": 0.4545
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.006,
+      0.021,
+      0.004
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.018,
+      0.215,
+      0.359
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1039,
+   "date": "2026-12-20",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "columns",
+    "palette": "berry",
+    "hitter": "-",
+    "backdrop": "steel",
+    "id": 1039,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 18.2,
+    "elev": 19.2,
+    "hook": "How much POWER to blow up the TOWERS?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.535,
+      0.744
+     ],
+     "ok"
+    ]
+   ]
   }
  ],
  "rejected": [
@@ -2291,6 +2376,57 @@
       0.264,
       0.086,
       0.193
+     ],
+     "high too weak"
+    ]
+   ]
+  },
+  {
+   "sig": "quake|magnitude|pyramid|ocean|-",
+   "date": "2026-12-20",
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.014,
+      0.0
+     ],
+     "high too weak"
+    ],
+    [
+     1.35,
+     [
+      0.0,
+      0.257,
+      0.0
+     ],
+     "high too weak"
+    ],
+    [
+     1.823,
+     [
+      0.0,
+      0.921,
+      0.0
+     ],
+     "high too weak"
+    ],
+    [
+     2.46,
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "high too weak"
+    ],
+    [
+     3.322,
+     [
+      0.0,
+      1.0,
+      0.0
      ],
      "high too weak"
     ]
