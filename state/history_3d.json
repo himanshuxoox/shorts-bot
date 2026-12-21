@@ -1,5 +1,5 @@
 {
- "next_id": 1042,
+ "next_id": 1044,
  "shorts": [
   {
    "id": 1000,
@@ -1789,6 +1789,82 @@
      [
       0.0,
       0.807,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1042,
+   "date": "2026-12-22",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "columns",
+    "palette": "mint",
+    "hitter": "red",
+    "backdrop": "sand",
+    "id": 1042,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": -22.1,
+    "elev": 16.1,
+    "hook": "How HEAVY to smash the TOWERS?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.535,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1043,
+   "date": "2026-12-22",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "cube",
+    "palette": "mint",
+    "hitter": "-",
+    "backdrop": "sage",
+    "id": 1043,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 33.0,
+    "elev": 17.6,
+    "hook": "How much POWER to blow up the CUBE?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.768,
       1.0
      ],
      "ok"
