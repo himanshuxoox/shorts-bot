@@ -1,5 +1,5 @@
 {
- "next_seed": 1960,
+ "next_seed": 1961,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2466,7 +2466,37 @@
    "format": "compilation",
    "seed": 1959,
    "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "shrink_duo",
+   "seed": 1960,
+   "title": "Which ball lasts longer? \ud83d\ude33 \ud83d\udfe1\ud83d\udd35 #shorts"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "sortwheel",
+   "seed": 1960,
+   "title": "Can a sorting algorithm fix the rainbow? \ud83c\udf08 #shorts"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "fourier",
+   "seed": 1960,
+   "title": "Wait for the last circle \u2728 #shorts"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "shrink",
+   "seed": 1960,
+   "title": "Ball vs wall \u2014 who wins? \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "compilation",
+   "seed": 1960,
+   "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
   }
  ],
- "lineup_pos": 34
+ "lineup_pos": 2
 }

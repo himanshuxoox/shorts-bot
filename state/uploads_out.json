@@ -2929,5 +2929,12 @@
   "publish_at": "2026-12-23T17:30:00+05:30",
   "long_form": false,
   "paced": false
+ },
+ "9N5c3mBp0ws": {
+  "format": "compilation",
+  "title": "16 Satisfying Physics & Math Simulations to Relax 🌙",
+  "seed": 1960,
+  "publish_at": "2026-12-27T15:00:00+05:30",
+  "long_form": true
  }
 }
