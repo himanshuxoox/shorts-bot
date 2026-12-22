@@ -1,5 +1,5 @@
 {
- "next_id": 1044,
+ "next_id": 1046,
  "shorts": [
   {
    "id": 1000,
@@ -1866,6 +1866,82 @@
       0.0,
       0.768,
       1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1044,
+   "date": "2026-12-23",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "cube",
+    "palette": "mono",
+    "hitter": "steel",
+    "backdrop": "sky",
+    "id": 1044,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": -19.8,
+    "elev": 20.6,
+    "hook": "Which ball breaks the CUBE?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.092,
+      0.848,
+      0.996
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1045,
+   "date": "2026-12-23",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "cube",
+    "palette": "sunset",
+    "hitter": "-",
+    "backdrop": "sky",
+    "id": 1045,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": -29.0,
+    "elev": 22.2,
+    "hook": "Which EARTHQUAKE knocks down the CUBE?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.963,
+      0.996
      ],
      "ok"
     ]
