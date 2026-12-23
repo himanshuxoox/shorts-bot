@@ -1,5 +1,5 @@
 {
- "next_seed": 1961,
+ "next_seed": 1962,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2496,7 +2496,31 @@
    "format": "compilation",
    "seed": 1960,
    "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "mirror",
+   "seed": 1961,
+   "title": "Sunlight + the right mirror = FIRE \ud83d\udd25 #shorts"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "focus_stretch",
+   "seed": 1961,
+   "title": "Stretch it, squash it \u2014 they STILL meet \u2728 #shorts"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "blackholes",
+   "seed": 1961,
+   "title": "You can HEAR the black holes speed up \ud83d\udd0a\ud83d\udd73\ufe0f #shorts"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "compilation",
+   "seed": 1961,
+   "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
   }
  ],
- "lineup_pos": 2
+ "lineup_pos": 5
 }
