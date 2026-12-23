@@ -1,5 +1,5 @@
 {
- "next_id": 1046,
+ "next_id": 1048,
  "shorts": [
   {
    "id": 1000,
@@ -1942,6 +1942,100 @@
       0.0,
       0.963,
       0.996
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1046,
+   "date": "2026-12-24",
+   "recipe": {
+    "action": "drop",
+    "variable": "gravity",
+    "structure": "pyramid",
+    "palette": "candy",
+    "hitter": "gold",
+    "backdrop": "orange",
+    "id": 1046,
+    "values": [
+     1.62,
+     9.81,
+     24.8
+    ],
+    "labels": [
+     "Moon gravity",
+     "Earth gravity",
+     "Jupiter gravity"
+    ],
+    "yaw": 10.4,
+    "elev": 24.0,
+    "hook": "The same crash on 3 PLANETS",
+    "k": 0.2066
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.021,
+      0.029,
+      0.036
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.029,
+      0.143,
+      0.143
+     ],
+     "high too weak"
+    ],
+    [
+     0.207,
+     [
+      0.15,
+      0.3,
+      0.343
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1047,
+   "date": "2026-12-24",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "tower",
+    "palette": "candy",
+    "hitter": "-",
+    "backdrop": "pink",
+    "id": 1047,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 10.7,
+    "elev": 20.6,
+    "hook": "How much POWER to blow up the TOWER?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.336,
+      1.0
      ],
      "ok"
     ]
