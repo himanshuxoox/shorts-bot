@@ -1,5 +1,5 @@
 {
- "next_seed": 1962,
+ "next_seed": 1967,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2520,7 +2520,31 @@
    "format": "compilation",
    "seed": 1961,
    "title": "16 Simulations You Can't Stop Watching \ud83e\udd2f"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "timestable",
+   "seed": 1962,
+   "title": "\u00d7 119 turns into graph paper?! \ud83e\udd2f #shorts"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "fourierart",
+   "seed": 1962,
+   "title": "Can circles paint a masterpiece? \ud83c\udfa8 Guess it first #shorts"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "shrink_duo",
+   "seed": 1966,
+   "title": "Which ball lasts longer? \ud83d\ude33 \ud83d\udfe2\ud83d\udd34 #shorts"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "focus_stretch",
+   "seed": 1962,
+   "title": "I keep changing the shape\u2026 do they still meet? \ud83d\ude33 #shorts"
   }
  ],
- "lineup_pos": 5
+ "lineup_pos": 9
 }
