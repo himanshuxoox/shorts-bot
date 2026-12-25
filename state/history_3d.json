@@ -1,5 +1,5 @@
 {
- "next_id": 1050,
+ "next_id": 1052,
  "shorts": [
   {
    "id": 1000,
@@ -2112,6 +2112,91 @@
       0.0,
       0.118,
       1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1050,
+   "date": "2026-12-26",
+   "recipe": {
+    "action": "drop",
+    "variable": "height",
+    "structure": "cube",
+    "palette": "candy",
+    "hitter": "gold",
+    "backdrop": "sage",
+    "id": 1050,
+    "values": [
+     1,
+     5,
+     25
+    ],
+    "labels": [
+     "1 m",
+     "5 m",
+     "25 m"
+    ],
+    "yaw": -5.2,
+    "elev": 21.4,
+    "hook": "From how high does it SMASH the CUBE?",
+    "k": 0.4545
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.021,
+      0.035
+     ],
+     "high too weak"
+    ],
+    [
+     0.455,
+     [
+      0.0,
+      0.215,
+      0.42
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1051,
+   "date": "2026-12-26",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "mass",
+    "structure": "pyramid",
+    "palette": "sunset",
+    "hitter": "steel",
+    "backdrop": "lavender",
+    "id": 1051,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 15.5,
+    "elev": 25.1,
+    "hook": "Which one breaks the PYRAMID?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.521,
+      0.621
      ],
      "ok"
     ]
