@@ -1,5 +1,5 @@
 {
- "next_seed": 1967,
+ "next_seed": 1968,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2544,7 +2544,31 @@
    "format": "focus_stretch",
    "seed": 1962,
    "title": "I keep changing the shape\u2026 do they still meet? \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "bumblebee",
+   "seed": 1967,
+   "title": "Every bounce plays Flight of the Bumblebee\u2026 at 2x speed \ud83d\udc1d #shorts"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "figure8",
+   "seed": 1967,
+   "title": "3 suns in a perfect figure 8\u2026 then a 4th arrives \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "rosette",
+   "seed": 1967,
+   "title": "Why doesn't this orbit close? \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "shrink",
+   "seed": 1967,
+   "title": "Guess how many bounces before the wall wins \ud83e\udd14 #shorts"
   }
  ],
- "lineup_pos": 9
+ "lineup_pos": 13
 }
