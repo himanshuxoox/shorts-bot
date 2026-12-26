@@ -1,5 +1,5 @@
 {
- "next_seed": 1968,
+ "next_seed": 1969,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2568,7 +2568,31 @@
    "format": "shrink",
    "seed": 1967,
    "title": "Guess how many bounces before the wall wins \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "fourier",
+   "seed": 1968,
+   "title": "Only circles. What will they draw? \ud83e\udd2f #shorts"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "metronomes",
+   "seed": 1968,
+   "title": "From chaos to perfect sync, by themselves \u23f1\ufe0f #shorts"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "focus_stretch",
+   "seed": 1968,
+   "title": "Will they still meet if I stretch it? \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "hilbert3d",
+   "seed": 1968,
+   "title": "Every corner splits into 8\u2026 \ud83e\uddca #shorts"
   }
  ],
- "lineup_pos": 13
+ "lineup_pos": 17
 }
