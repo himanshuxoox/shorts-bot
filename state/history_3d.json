@@ -1,5 +1,5 @@
 {
- "next_id": 1052,
+ "next_id": 1054,
  "shorts": [
   {
    "id": 1000,
@@ -2197,6 +2197,118 @@
       0.0,
       0.521,
       0.621
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1052,
+   "date": "2026-12-27",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "tower",
+    "palette": "checker",
+    "hitter": "-",
+    "backdrop": "orange",
+    "id": 1052,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": 25.0,
+    "elev": 15.3,
+    "hook": "Which EARTHQUAKE knocks down the TOWER?",
+    "k": 1.44
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "middle too weak"
+    ],
+    [
+     1.2,
+     [
+      0.0,
+      0.007,
+      1.0
+     ],
+     "middle too weak"
+    ],
+    [
+     1.44,
+     [
+      0.0,
+      0.95,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1053,
+   "date": "2026-12-27",
+   "recipe": {
+    "action": "wrecking",
+    "variable": "size",
+    "structure": "pyramid",
+    "palette": "ocean",
+    "hitter": "black",
+    "backdrop": "steel",
+    "id": 1053,
+    "values": [
+     0.2,
+     0.45,
+     0.85
+    ],
+    "labels": [
+     "Small ball",
+     "Medium ball",
+     "HUGE ball"
+    ],
+    "yaw": -19.7,
+    "elev": 23.2,
+    "hook": "Which ball breaks the PYRAMID?",
+    "k": 4.84
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.264,
+      0.393,
+      0.7
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.207,
+      0.393,
+      0.7
+     ],
+     "low too strong"
+    ],
+    [
+     4.84,
+     [
+      0.036,
+      0.393,
+      0.707
      ],
      "ok"
     ]
