@@ -1,5 +1,5 @@
 {
- "next_id": 1054,
+ "next_id": 1056,
  "shorts": [
   {
    "id": 1000,
@@ -2309,6 +2309,82 @@
       0.036,
       0.393,
       0.707
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1054,
+   "date": "2026-12-28",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "tower",
+    "palette": "rainbow",
+    "hitter": "steel",
+    "backdrop": "mint",
+    "id": 1054,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": 27.8,
+    "elev": 24.0,
+    "hook": "How HEAVY to smash the TOWER?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.243,
+      0.986
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1055,
+   "date": "2026-12-28",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "wall",
+    "palette": "sunset",
+    "hitter": "-",
+    "backdrop": "orange",
+    "id": 1055,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": -18.7,
+    "elev": 15.0,
+    "hook": "How much POWER to blow up the WALL?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.737,
+      1.0
      ],
      "ok"
     ]
