@@ -1,5 +1,5 @@
 {
- "next_seed": 1970,
+ "next_seed": 1971,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2616,6 +2616,12 @@
    "format": "compilation",
    "seed": 1969,
    "title": "16 Oddly Satisfying Simulations \u2014 Watch Till the End"
+  },
+  {
+   "date": "2026-12-28",
+   "format": "compilation",
+   "seed": 1970,
+   "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
   }
  ],
  "lineup_pos": 20
