@@ -1,5 +1,5 @@
 {
- "next_seed": 1971,
+ "next_seed": 1972,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2622,7 +2622,37 @@
    "format": "compilation",
    "seed": 1970,
    "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "shrink",
+   "seed": 1971,
+   "title": "Every bounce SHRINKS the ball and GROWS the wall \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "chaosgame",
+   "seed": 1971,
+   "title": "Random dots\u2026 wait for it \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "shrink_shape",
+   "seed": 1971,
+   "title": "Did you recognize the music? \ud83c\udfb5 #shorts"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "blackholes",
+   "seed": 1971,
+   "title": "1,200 stars vs 2 black holes. How many survive? \ud83d\udd73\ufe0f #shorts"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "compilation",
+   "seed": 1971,
+   "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
   }
  ],
- "lineup_pos": 20
+ "lineup_pos": 24
 }
