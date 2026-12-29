@@ -1,5 +1,5 @@
 {
- "next_id": 1058,
+ "next_id": 1060,
  "shorts": [
   {
    "id": 1000,
@@ -2478,6 +2478,91 @@
      [
       0.0,
       0.993,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1058,
+   "date": "2026-12-30",
+   "recipe": {
+    "action": "drop",
+    "variable": "mass",
+    "structure": "cube",
+    "palette": "ocean",
+    "hitter": "steel",
+    "backdrop": "steel",
+    "id": 1058,
+    "values": [
+     1,
+     50,
+     1000
+    ],
+    "labels": [
+     "1 kg",
+     "50 kg",
+     "1,000 kg"
+    ],
+    "yaw": -18.9,
+    "elev": 20.3,
+    "hook": "How HEAVY to smash the CUBE?",
+    "k": 0.625
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      0.006,
+      0.961
+     ],
+     "middle too weak"
+    ],
+    [
+     0.625,
+     [
+      0.0,
+      0.203,
+      0.961
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1059,
+   "date": "2026-12-30",
+   "recipe": {
+    "action": "quake",
+    "variable": "magnitude",
+    "structure": "columns",
+    "palette": "berry",
+    "hitter": "-",
+    "backdrop": "steel",
+    "id": 1059,
+    "values": [
+     3,
+     6,
+     9
+    ],
+    "labels": [
+     "Magnitude 3",
+     "Magnitude 6",
+     "Magnitude 9"
+    ],
+    "yaw": 4.8,
+    "elev": 15.9,
+    "hook": "Which EARTHQUAKE knocks down the TOWERS?",
+    "k": 1.0
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.0,
+      1.0,
       1.0
      ],
      "ok"
