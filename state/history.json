@@ -1,5 +1,5 @@
 {
- "next_seed": 1972,
+ "next_seed": 1973,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2652,7 +2652,31 @@
    "format": "compilation",
    "seed": 1971,
    "title": "16 Most Satisfying Simulations \u2014 7 Minutes of Pure Satisfaction"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "focus_stretch",
+   "seed": 1972,
+   "title": "Stretch it, squash it \u2014 they STILL meet \u2728 #shorts"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "bumblebee",
+   "seed": 1972,
+   "title": "The ball is 2x faster\u2026 can you keep up with the song? \ud83d\udc1d #shorts"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "fourier",
+   "seed": 1972,
+   "title": "Spinning circles draw THIS\u2026 guess first \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "compilation",
+   "seed": 1972,
+   "title": "16 Satisfying Physics & Math Simulations to Relax \ud83c\udf19"
   }
  ],
- "lineup_pos": 24
+ "lineup_pos": 27
 }

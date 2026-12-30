@@ -3300,5 +3300,12 @@
   "publish_at": "2026-12-31T17:30:00+05:30",
   "long_form": false,
   "paced": false
+ },
+ "AsN-qWBYsWw": {
+  "format": "compilation",
+  "title": "16 Satisfying Physics & Math Simulations to Relax 🌙",
+  "seed": 1972,
+  "publish_at": "2027-01-03T21:00:00+05:30",
+  "long_form": true
  }
 }
