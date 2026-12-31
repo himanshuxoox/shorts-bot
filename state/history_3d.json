@@ -1,5 +1,5 @@
 {
- "next_id": 1062,
+ "next_id": 1064,
  "shorts": [
   {
    "id": 1000,
@@ -2640,6 +2640,100 @@
       0.0,
       0.079,
       0.836
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1062,
+   "date": "2027-01-01",
+   "recipe": {
+    "action": "drop",
+    "variable": "gravity",
+    "structure": "columns",
+    "palette": "ocean",
+    "hitter": "steel",
+    "backdrop": "sage",
+    "id": 1062,
+    "values": [
+     1.62,
+     9.81,
+     24.8
+    ],
+    "labels": [
+     "Moon gravity",
+     "Earth gravity",
+     "Jupiter gravity"
+    ],
+    "yaw": -33.6,
+    "elev": 24.3,
+    "hook": "The same crash on 3 PLANETS",
+    "k": 2.2
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.488,
+      0.326,
+      0.721
+     ],
+     "low too strong"
+    ],
+    [
+     2.2,
+     [
+      0.233,
+      0.395,
+      0.651
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1063,
+   "date": "2027-01-01",
+   "recipe": {
+    "action": "spin",
+    "variable": "rpm",
+    "structure": "columns",
+    "palette": "ocean",
+    "hitter": "-",
+    "backdrop": "peach",
+    "id": 1063,
+    "values": [
+     10,
+     60,
+     200
+    ],
+    "labels": [
+     "10 RPM",
+     "60 RPM",
+     "200 RPM"
+    ],
+    "yaw": -33.3,
+    "elev": 17.4,
+    "hook": "How FAST until the TOWERS flies apart?",
+    "k": 0.7
+   },
+   "tests": [
+    [
+     1.0,
+     [
+      0.721,
+      0.977,
+      1.0
+     ],
+     "low too strong"
+    ],
+    [
+     0.7,
+     [
+      0.116,
+      0.953,
+      1.0
      ],
      "ok"
     ]
