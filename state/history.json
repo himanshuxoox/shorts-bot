@@ -1,5 +1,5 @@
 {
- "next_seed": 1974,
+ "next_seed": 1988,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2700,7 +2700,43 @@
    "format": "fourierart",
    "seed": 1973,
    "title": "Can circles paint a masterpiece? \ud83c\udfa8 Guess it first #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "shrink",
+   "seed": 1974,
+   "title": "Ball vs wall \u2014 who wins? \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "timestable",
+   "seed": 1974,
+   "title": "Guess how many petals \u00d7 10 makes \ud83c\udf38 #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "shrinksphere",
+   "seed": 1974,
+   "title": "Ball vs a growing wall \u2014 in 3D \ud83d\ude33 #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "shrink_duo",
+   "seed": 1987,
+   "title": "Green vs Yellow \u2014 every bounce SHRINKS the ball \ud83d\ude33 \ud83d\udfe2\ud83d\udfe1 #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "sortwheel",
+   "seed": 1974,
+   "title": "This is what sorting SOUNDS like \ud83d\udd0a #shorts"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "fourier",
+   "seed": 1974,
+   "title": "Wait for the last circle \u2728 #shorts"
   }
  ],
- "lineup_pos": 31
+ "lineup_pos": 1
 }
