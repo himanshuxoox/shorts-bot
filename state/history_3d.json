@@ -1,5 +1,5 @@
 {
- "next_id": 1066,
+ "next_id": 1068,
  "shorts": [
   {
    "id": 1000,
@@ -2810,6 +2810,82 @@
       0.0,
       0.197,
       1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1066,
+   "date": "2027-01-03",
+   "recipe": {
+    "action": "wind",
+    "variable": "speed",
+    "structure": "columns",
+    "palette": "ocean",
+    "hitter": "-",
+    "backdrop": "lavender",
+    "id": 1066,
+    "values": [
+     20,
+     80,
+     300
+    ],
+    "labels": [
+     "20 km/h",
+     "80 km/h",
+     "300 km/h"
+    ],
+    "yaw": 14.2,
+    "elev": 16.9,
+    "hook": "How much WIND to knock down the TOWERS?",
+    "k": 0.03
+   },
+   "tests": [
+    [
+     0.03,
+     [
+      0.0,
+      0.86,
+      1.0
+     ],
+     "ok"
+    ]
+   ]
+  },
+  {
+   "id": 1067,
+   "date": "2027-01-03",
+   "recipe": {
+    "action": "blast",
+    "variable": "power",
+    "structure": "columns",
+    "palette": "ocean",
+    "hitter": "-",
+    "backdrop": "orange",
+    "id": 1067,
+    "values": [
+     1,
+     10,
+     100
+    ],
+    "labels": [
+     "Power 1",
+     "Power 10",
+     "Power 100"
+    ],
+    "yaw": 25.8,
+    "elev": 17.7,
+    "hook": "How much POWER to blow up the TOWERS?",
+    "k": 0.15
+   },
+   "tests": [
+    [
+     0.15,
+     [
+      0.0,
+      0.535,
+      0.744
      ],
      "ok"
     ]
