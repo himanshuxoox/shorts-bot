@@ -1,5 +1,5 @@
 {
- "next_seed": 1988,
+ "next_seed": 1989,
  "videos": [
   {
    "date": "2026-10-02",
@@ -2736,7 +2736,31 @@
    "format": "fourier",
    "seed": 1974,
    "title": "Wait for the last circle \u2728 #shorts"
+  },
+  {
+   "date": "2027-01-02",
+   "format": "shrink",
+   "seed": 1988,
+   "title": "Guess how many bounces before the wall wins \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2027-01-02",
+   "format": "mirror",
+   "seed": 1988,
+   "title": "Can a mirror light a match? \ud83d\udd25 Watch the 3rd one #shorts"
+  },
+  {
+   "date": "2027-01-02",
+   "format": "focus_stretch",
+   "seed": 1988,
+   "title": "Will they still meet if I stretch it? \ud83e\udd14 #shorts"
+  },
+  {
+   "date": "2027-01-02",
+   "format": "blackholes",
+   "seed": 1988,
+   "title": "You can HEAR the black holes speed up \ud83d\udd0a\ud83d\udd73\ufe0f #shorts"
   }
  ],
- "lineup_pos": 1
+ "lineup_pos": 5
 }
